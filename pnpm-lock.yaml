@@ -175,6 +175,15 @@ importers:
       '@fingerprintjs/fingerprintjs':
         specifier: 5.3.0
         version: 5.3.0
+      '@playwright/test':
+        specifier: ^1.51.0
+        version: 1.64.1
+      '@rollup/plugin-node-resolve':
+        specifier: ^16.0.3
+        version: 16.0.3(rollup@4.67.4)
+      '@rollup/plugin-terser':
+        specifier: ^1.0.2
+        version: 1.0.2(rollup@4.67.4)
       '@thenightwatch/angular':
         specifier: workspace:*
         version: link:packages/angular
@@ -214,15 +223,6 @@ importers:
       '@thenightwatch/web-agent':
         specifier: workspace:*
         version: link:packages/pro-web-agent
-      '@playwright/test':
-        specifier: ^1.51.0
-        version: 1.64.1
-      '@rollup/plugin-node-resolve':
-        specifier: ^16.0.3
-        version: 16.0.3(rollup@4.67.4)
-      '@rollup/plugin-terser':
-        specifier: ^1.0.2
-        version: 1.0.2(rollup@4.67.4)
       '@types/node':
         specifier: ^22.13.10
         version: 22.20.5
@@ -331,8 +331,8 @@ importers:
         version: link:../../packages/core
     devDependencies:
       vite:
-        specifier: ^6.2.2
-        version: 6.4.5(@types/node@22.20.5)(sass@1.85.0)(terser@5.51.2)
+        specifier: ^6.4.6
+        version: 6.4.6(@types/node@22.20.5)(sass@1.85.0)(terser@5.51.2)
 
   packages/angular:
     dependencies:
@@ -3633,8 +3633,8 @@ packages:
       yaml:
         optional: true
 
-  vite@6.4.5:
-    resolution: {integrity: sha512-4enwjFfi4IwtEh0w+jPzpLVOFQiPHmmzPxcHXQOyEur47o6u0jE573DmGpjA+7irXoMLYRZD5ZaFUEneS3abPg==}
+  vite@6.4.6:
+    resolution: {integrity: sha512-RtsraAwEG68idOA6iUOoIpOlcSKROnf815aIq9qHTSrDNpLoBrBa12suyfcEd8qn0xwOVQI1Yhm1GbmTjF600A==}
     engines: {node: ^18.0.0 || ^20.0.0 || >=22.0.0}
     hasBin: true
     peerDependencies:
@@ -6841,7 +6841,7 @@ snapshots:
       sass: 1.85.0
       terser: 5.51.2
 
-  vite@6.4.5(@types/node@22.20.5)(sass@1.85.0)(terser@5.51.2):
+  vite@6.4.6(@types/node@22.20.5)(sass@1.85.0)(terser@5.51.2):
     dependencies:
       esbuild: 0.25.12
       fdir: 6.5.0(picomatch@4.0.7)
